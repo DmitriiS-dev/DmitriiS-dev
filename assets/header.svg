@@ -15,7 +15,7 @@
 </defs>
 <style>
   .name{font:800 64px -apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;letter-spacing:-1.5px}
-  .role{font:500 24px ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace;fill:#c9d1d9;opacity:0}
+  .role{font:500 24px ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace;fill:#e6edf3;opacity:0}
   .loc{font:500 15px -apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;fill:#8b949e;letter-spacing:.5px}
   .ga{animation:drift 14s ease-in-out infinite}
   .gb{animation:drift 18s ease-in-out infinite reverse}
