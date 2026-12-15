@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="320" viewBox="0 0 600 320" role="img" aria-label="Animated terminal running Rust, Helm, Kubernetes and Java commands">
+<title>Animated terminal running Rust, Helm, Kubernetes and Java commands</title>
+<style>
+  text{font:14px ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace;white-space:pre}
+  .p{fill:#ff9a5a;font-weight:700} .c{fill:#e6edf3} .o{fill:#8b949e} .ok{fill:#7ee787}
+  .tt{font:12px -apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;fill:#8b949e}
+  .l0{animation:l0 16.0s infinite step-end}@keyframes l0{0%{opacity:0}3.750%{opacity:1}96.250%{opacity:0}}
+.t0{animation:t0 16.0s infinite}@keyframes t0{0%,3.750%{clip-path:inset(0 100% 0 0)}7.500%,100%{clip-path:inset(0 0 0 0)}}
+.t0{animation-timing-function:steps(10,end)}
+.l1{animation:l1 16.0s infinite step-end}@keyframes l1{0%{opacity:0}10.625%{opacity:1}96.250%{opacity:0}}
+.l2{animation:l2 16.0s infinite step-end}@keyframes l2{0%{opacity:0}12.813%{opacity:1}96.250%{opacity:0}}
+.l3{animation:l3 16.0s infinite step-end}@keyframes l3{0%{opacity:0}15.000%{opacity:1}96.250%{opacity:0}}
+.t3{animation:t3 16.0s infinite}@keyframes t3{0%,15.000%{clip-path:inset(0 100% 0 0)}30.375%,100%{clip-path:inset(0 0 0 0)}}
+.t3{animation-timing-function:steps(41,end)}
+.l4{animation:l4 16.0s infinite step-end}@keyframes l4{0%{opacity:0}33.500%{opacity:1}96.250%{opacity:0}}
+.l5{animation:l5 16.0s infinite step-end}@keyframes l5{0%{opacity:0}35.688%{opacity:1}96.250%{opacity:0}}
+.t5{animation:t5 16.0s infinite}@keyframes t5{0%,35.688%{clip-path:inset(0 100% 0 0)}50.688%,100%{clip-path:inset(0 0 0 0)}}
+.t5{animation-timing-function:steps(40,end)}
+.l6{animation:l6 16.0s infinite step-end}@keyframes l6{0%{opacity:0}53.812%{opacity:1}96.250%{opacity:0}}
+.l7{animation:l7 16.0s infinite step-end}@keyframes l7{0%{opacity:0}56.000%{opacity:1}96.250%{opacity:0}}
+.t7{animation:t7 16.0s infinite}@keyframes t7{0%,56.000%{clip-path:inset(0 100% 0 0)}60.125%,100%{clip-path:inset(0 0 0 0)}}
+.t7{animation-timing-function:steps(11,end)}
+.l8{animation:l8 16.0s infinite step-end}@keyframes l8{0%{opacity:0}63.250%{opacity:1}96.250%{opacity:0}}
+.l9{animation:l9 16.0s infinite step-end}@keyframes l9{0%{opacity:0}65.438%{opacity:1}96.250%{opacity:0}}
+.t9{animation:t9 16.0s infinite}@keyframes t9{0%,65.438%{clip-path:inset(0 100% 0 0)}67.687%,100%{clip-path:inset(0 0 0 0)}}
+.t9{animation-timing-function:steps(6,end)}
+.cur{animation:cur 16.0s infinite step-end}@keyframes cur{0%{opacity:0}70.812%{opacity:1}73.937%{opacity:0}77.062%{opacity:1}80.187%{opacity:0}83.312%{opacity:1}86.437%{opacity:0}89.562%{opacity:1}92.687%{opacity:0}96.250%{opacity:0}}
+
+  @media (prefers-reduced-motion: reduce){g,rect,text{animation:none!important;opacity:1!important;clip-path:none!important}}
+</style>
+<rect x="0.5" y="0.5" width="599" height="319" rx="14" fill="#0d1117" stroke="#30363d"/>
+<path d="M14.5 .5h571a14 14 0 0 1 14 14v22H.5v-22a14 14 0 0 1 14-14z" fill="#161b22"/>
+<line x1="0" y1="36.5" x2="600" y2="36.5" stroke="#30363d"/>
+<circle cx="22" cy="18" r="6" fill="#ff5f56"/><circle cx="42" cy="18" r="6" fill="#ffbd2e"/><circle cx="62" cy="18" r="6" fill="#27c93f"/>
+<text class="tt" x="300.0" y="22" text-anchor="middle">~/dev (fish)</text>
+<g class="l0" opacity="0"><text x="24" y="72" class="p">❯</text><text x="40.8" y="72" class="c t0">cargo test</text></g><g class="l1" opacity="0"><text x="24" y="94" class="o">   Compiling playground v0.1.0</text></g><g class="l2" opacity="0"><text x="24" y="116" class="ok">test result: ok.</text></g><g class="l3" opacity="0"><text x="24" y="138" class="p">❯</text><text x="40.8" y="138" class="c t3">helm upgrade --install api ./chart -n dev</text></g><g class="l4" opacity="0"><text x="24" y="160" class="o">Release &quot;api&quot; has been upgraded. Happy Helming!</text></g><g class="l5" opacity="0"><text x="24" y="182" class="p">❯</text><text x="40.8" y="182" class="c t5">kubectl rollout status deploy/api -n dev</text></g><g class="l6" opacity="0"><text x="24" y="204" class="ok">deployment &quot;api&quot; successfully rolled out</text></g><g class="l7" opacity="0"><text x="24" y="226" class="p">❯</text><text x="40.8" y="226" class="c t7">./mvnw test</text></g><g class="l8" opacity="0"><text x="24" y="248" class="ok">[INFO] BUILD SUCCESS</text></g><g class="l9" opacity="0"><text x="24" y="270" class="p">❯</text><text x="40.8" y="270" class="c t9">nvim .</text></g>
+<rect class="cur" x="99.60000000000001" y="258" width="8.4" height="16" fill="#ffd27a" opacity="0"/>
+</svg>

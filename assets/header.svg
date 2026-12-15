@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" role="img" aria-label="Dmitrii Sizikov, software engineer in London">
+<title>Dmitrii Sizikov, software engineer in London</title>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#0b0f19"/><stop offset=".55" stop-color="#121826"/><stop offset="1" stop-color="#1c1424"/>
+  </linearGradient>
+  <linearGradient id="name" x1="0" x2="1">
+    <stop offset="0" stop-color="#ffd27a"/><stop offset=".5" stop-color="#ff9a5a"/><stop offset="1" stop-color="#ff6b81"/>
+    <animateTransform attributeName="gradientTransform" type="translate" values="-0.4 0;0.4 0;-0.4 0" dur="8s" repeatCount="indefinite"/>
+  </linearGradient>
+  <radialGradient id="glowA"><stop offset="0" stop-color="#ff8a3d" stop-opacity=".38"/><stop offset="1" stop-color="#ff8a3d" stop-opacity="0"/></radialGradient>
+  <radialGradient id="glowB"><stop offset="0" stop-color="#2dd4bf" stop-opacity=".30"/><stop offset="1" stop-color="#2dd4bf" stop-opacity="0"/></radialGradient>
+  <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#ffffff" stroke-opacity=".05"/></pattern>
+  <clipPath id="clip"><rect width="1200" height="260" rx="18"/></clipPath>
+</defs>
+<style>
+  .name{font:800 64px -apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;letter-spacing:-1.5px}
+  .role{font:500 24px ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace;fill:#f0f3f6;opacity:0}
+  .loc{font:500 16px -apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;fill:#c9d1d9;letter-spacing:.5px}
+  .ga{animation:drift 14s ease-in-out infinite}
+  .gb{animation:drift 18s ease-in-out infinite reverse}
+  @keyframes drift{0%,100%{transform:translate(0,0)}50%{transform:translate(160px,30px)}}
+  .wave{animation:wave 10s linear infinite}
+  @keyframes wave{from{transform:translateX(0)}to{transform:translateX(-600px)}}
+  
+  .r0{animation:r0 14.0s infinite}
+  @keyframes r0{0%{opacity:0;transform:translateY(10px)}0.00%{opacity:0;transform:translateY(10px)}3.00%{opacity:1;transform:translateY(0)}22.00%{opacity:1;transform:translateY(0)}25.00%{opacity:0;transform:translateY(-10px)}100%{opacity:0}}
+  .r1{animation:r1 14.0s infinite}
+  @keyframes r1{0%{opacity:0;transform:translateY(10px)}25.00%{opacity:0;transform:translateY(10px)}28.00%{opacity:1;transform:translateY(0)}47.00%{opacity:1;transform:translateY(0)}50.00%{opacity:0;transform:translateY(-10px)}100%{opacity:0}}
+  .r2{animation:r2 14.0s infinite}
+  @keyframes r2{0%{opacity:0;transform:translateY(10px)}50.00%{opacity:0;transform:translateY(10px)}53.00%{opacity:1;transform:translateY(0)}72.00%{opacity:1;transform:translateY(0)}75.00%{opacity:0;transform:translateY(-10px)}100%{opacity:0}}
+  .r3{animation:r3 14.0s infinite}
+  @keyframes r3{0%{opacity:0;transform:translateY(10px)}75.00%{opacity:0;transform:translateY(10px)}78.00%{opacity:1;transform:translateY(0)}97.00%{opacity:1;transform:translateY(0)}100.00%{opacity:0;transform:translateY(-10px)}100%{opacity:0}}
+  @media (prefers-reduced-motion: reduce){.ga,.gb,.wave{animation:none} .role{animation:none!important;opacity:0} .r0{opacity:1}}
+</style>
+<g clip-path="url(#clip)">
+  <rect width="1200" height="260" fill="url(#bg)"/>
+  <rect width="1200" height="260" fill="url(#grid)"/>
+  <circle class="ga" cx="220" cy="60" r="260" fill="url(#glowA)"/>
+  <circle class="gb" cx="980" cy="230" r="280" fill="url(#glowB)"/>
+  <g class="wave" opacity=".12">
+    <path d="M0 232 C150 212 300 252 450 232 S750 212 900 232 S1200 252 1350 232 S1650 212 1800 232 V260 H0Z" fill="#ff8a3d"/>
+  </g>
+  <g class="wave" opacity=".14" style="animation-duration:15s">
+    <path d="M0 242 C150 262 300 222 450 242 S750 262 900 242 S1200 222 1350 242 S1650 262 1800 242 V260 H0Z" fill="#2dd4bf"/>
+  </g>
+  <text class="loc" x="600" y="62" text-anchor="middle">Hi, I&#8217;m</text>
+  <text class="name" x="600" y="138" text-anchor="middle" fill="url(#name)">Dmitrii Sizikov</text>
+  <text class="role r0" x="600" y="186" text-anchor="middle">Software engineer in London</text><text class="role r1" x="600" y="186" text-anchor="middle">Exploring Rust</text><text class="role r2" x="600" y="186" text-anchor="middle">Trying out new tech, one side project at a time</text><text class="role r3" x="600" y="186" text-anchor="middle">Kubernetes, Helm and Azure lately</text>
+</g>
+</svg>
