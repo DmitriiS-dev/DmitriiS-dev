@@ -1,41 +1,61 @@
-<h1 align="center">Hi 👋, I'm Dmitrii</h1>
-<h3 align="center">Software Engineer | London, UK</h3>
-<p align="center">Full-stack engineer who enjoys building real products end to end, and lately spends a lot of time in the terminal learning Go and Rust.</p>
+<p align="center">
+  <img src="./assets/header.svg" alt="Dmitrii Sizikov, software engineer in London" width="100%"/>
+</p>
 
-<img align="right" alt="Coding" width="400" src="https://cdn.dribbble.com/users/286354/screenshots/1207913/process-animated-develop-600x800.gif">
+<p align="center">
+  <a href="https://linkedin.com/in/dmitrii-sizikov/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://www.leetcode.com/dmitrii-siz"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"/></a>
+  <a href="mailto:dmitrii.sizikov.uk@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+</p>
 
-- 🔭 Day to day I work across **TypeScript/React**, **Java (Spring Boot)**, **C# (.NET)** and **Python**, with **Docker** and **GitLab CI/CD** pipelines holding it all together.
+<img align="right" width="440" src="./assets/terminal.svg" alt="Animated terminal running Rust, Go and Java projects"/>
 
-- 🌱 Currently learning **Go** (gRPC, Protocol Buffers, Cobra CLIs) and **Rust** (working through [Advent of Code 2026](https://github.com/DmitriiS-dev/aoc-2026) in Rust 🦀).
+### About me
 
-- 🛠️ Living in the terminal: a fully scripted Linux dev environment with **Neovim**, **tmux**, **Fish** and modern CLI tools ([environment-setup](https://github.com/DmitriiS-dev/environment-setup)).
+I'm a full-stack engineer in London. I like taking an idea all the way from database to deployed UI, and I care about tests and pipelines as much as the features.
 
-- 🤖 Building with AI: LLM agents, AI-assisted workflows, and apps on top of the Groq API.
-
-- 📚 Recently completed O'Reilly courses on **Advanced Java** and **C#** (benchmarking, performance and problem solving).
-
-- 📫 How to reach me: **dmitrii.sizikov.uk@gmail.com**
+- 🔭 **Day to day:** TypeScript and React, Java with Spring Boot, C# and .NET, and Python, shipped with Docker and GitLab CI/CD.
+- 🌱 **Learning now:** Go (gRPC, Protocol Buffers, Cobra CLIs) and Rust, which I'm using for [Advent of Code 2026](https://github.com/DmitriiS-dev/aoc-2026) 🦀
+- 🛠️ **Setup:** a scripted Linux environment built around Neovim, tmux and Fish ([environment-setup](https://github.com/DmitriiS-dev/environment-setup)).
+- 🤖 **AI:** building agents and LLM-powered apps, from hackathon projects to my own day-to-day workflows.
+- 🎓 **Background:** my university final year project, [AniFinder](https://github.com/DmitriiS-dev/Final-Year-Project), used machine learning to identify UK wildlife from a photo.
+- 📚 **Recently finished:** O'Reilly courses in Advanced Java and C#.
 
 <br clear="right"/>
 
-<h3 align="left">🚀 Featured projects:</h3>
+### 🚀 Featured projects
 
-| Project | What it is | Built with |
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <a href="https://github.com/DmitriiS-dev/honeyhive-showcase"><img src="./assets/projects/honeyhive.jpg" alt="HoneyHive products page"/></a>
+      <p><b><a href="https://github.com/DmitriiS-dev/honeyhive-showcase">🍯 HoneyHive</a></b><br/>
+      E-commerce platform connecting UK beekeepers with customers, with real-time stock reservation and a multi-step checkout. <a href="https://musical-marzipan-4eeb94.netlify.app/">Live demo</a></p>
+      <sub>React · TypeScript · Spring Boot · MySQL · Playwright · GitLab CI/CD</sub>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://github.com/DmitriiS-dev/Final-Year-Project"><img src="./assets/projects/anifinder.jpg" alt="AniFinder app screens and mascot"/></a>
+      <p><b><a href="https://github.com/DmitriiS-dev/Final-Year-Project">🐾 AniFinder</a></b><br/>
+      My final year project: an Android app that helps children identify UK animals and bugs from a photo, then quizzes them on what they found. <a href="https://www.youtube.com/watch?v=tqCyEpSSgD8">Video demo</a></p>
+      <sub>Kotlin · Python · TensorFlow · image classification</sub>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://github.com/DmitriiS-dev/FinQuery-UK-Banking-Products-Assistant"><img src="./assets/projects/finquery.jpg" alt="FinQuery assistant screen"/></a>
+      <p><b><a href="https://github.com/DmitriiS-dev/FinQuery-UK-Banking-Products-Assistant">💷 FinQuery</a></b><br/>
+      Hackathon AI assistant that finds and compares UK bank products using AI agents and graph queries. <a href="https://www.youtube.com/watch?v=bgXbbSBRVgU">Video demo</a></p>
+      <sub>React · FastAPI · ArangoDB · Groq API</sub>
+    </td>
+  </tr>
+</table>
+
+| Also building | What it is | Stack |
 | --- | --- | --- |
-| 🦀 [aoc-2026](https://github.com/DmitriiS-dev/aoc-2026) | My Advent of Code 2026 solutions | Rust |
-| 🐧 [environment-setup](https://github.com/DmitriiS-dev/environment-setup) | One-command, modular dev environment for Ubuntu, Debian, Fedora, Arch, Oracle Linux, WSL and containers, with a health-check suite | Bash, Neovim, tmux, Fish, Atuin, UFW |
-| ⚡ [basic-grpc-server](https://github.com/DmitriiS-dev/basic-grpc-server) | TaskFlow: a task management service with a gRPC API and a Cobra CLI client | Go, gRPC, Protocol Buffers, Cobra |
-| 🍯 [honeyhive-showcase](https://github.com/DmitriiS-dev/honeyhive-showcase) | Full-stack e-commerce platform connecting UK beekeepers with customers, with real-time stock reservation and a multi-step checkout ([live demo](https://musical-marzipan-4eeb94.netlify.app/)) | React, TypeScript, Spring Boot, MySQL, Playwright, JUnit, GitLab CI/CD, Docker |
-| 💷 [FinQuery](https://github.com/DmitriiS-dev/FinQuery-UK-Banking-Products-Assistant) | Hackathon project: an AI assistant that finds UK bank products using AI agents and graph queries | React, FastAPI, ArangoDB (AQL), Groq API |
-| 🎬 [VideoTranscriber](https://github.com/DmitriiS-dev/VideoTranscriber) | Upload a video and get back its audio or an audio summary | Java |
+| 🦀 [aoc-2026](https://github.com/DmitriiS-dev/aoc-2026) | Advent of Code 2026 solutions | Rust |
+| ⚡ [basic-grpc-server](https://github.com/DmitriiS-dev/basic-grpc-server) | TaskFlow: a task service with a gRPC API and a Cobra CLI client | Go, gRPC, Protocol Buffers |
+| 🐧 [environment-setup](https://github.com/DmitriiS-dev/environment-setup) | One command to set up my dev environment on Ubuntu, Debian, Fedora, Arch, WSL and containers | Bash, Neovim, tmux, Fish |
+| 🎬 [VideoTranscriber](https://github.com/DmitriiS-dev/VideoTranscriber) | Upload a video, get back its audio or an audio summary | Java |
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/dmitrii-sizikov/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="LinkedIn" height="30" width="40" /></a>
-<a href="https://www.leetcode.com/dmitrii-siz" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="LeetCode" height="30" width="40" /></a>
-</p>
-
-<h3 align="left">Languages and Tools:</h3>
+### 🧰 Languages and tools
 
 <h4 align="left">Languages</h4>
 <p align="left">
@@ -111,3 +131,12 @@
   <a href="https://jupyter.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/jupyter/jupyter-original.svg" alt="Jupyter" title="Jupyter" width="40" height="40"/></a>
   <a href="https://www.mathworks.com/products/matlab.html" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/matlab/matlab-original.svg" alt="MATLAB" title="MATLAB" width="40" height="40"/></a>
 </p>
+
+
+### 🐍 My contributions, eaten by a snake
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DmitriiS-dev/DmitriiS-dev/output/github-snake-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/DmitriiS-dev/DmitriiS-dev/output/github-snake.svg"/>
+  <img alt="Contribution graph being eaten by a snake" src="https://raw.githubusercontent.com/DmitriiS-dev/DmitriiS-dev/output/github-snake.svg"/>
+</picture>
