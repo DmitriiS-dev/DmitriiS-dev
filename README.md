@@ -8,18 +8,18 @@
   <a href="mailto:dmitrii.sizikov.uk@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 </p>
 
-<img align="right" width="440" src="./assets/terminal.svg" alt="Animated terminal running Rust, Go and Java projects"/>
+<img align="right" width="440" src="./assets/terminal.svg" alt="Animated terminal running Rust, Helm, Kubernetes and Java commands"/>
 
 ### About me
 
-I'm a full-stack engineer in London. I like taking an idea all the way from database to deployed UI, and I care about tests and pipelines as much as the features.
+I'm a software engineer based in London. I enjoy building things end to end, and I'm happiest when I'm picking up something new and figuring out how it works.
 
-- 🔭 **Day to day:** TypeScript and React, Java with Spring Boot, C# and .NET, and Python, shipped with Docker and GitLab CI/CD.
-- 🌱 **Learning now:** Go (gRPC, Protocol Buffers, Cobra CLIs) and Rust, which I'm using for [Advent of Code 2026](https://github.com/DmitriiS-dev/aoc-2026) 🦀
-- 🛠️ **Setup:** a scripted Linux environment built around Neovim, tmux and Fish ([environment-setup](https://github.com/DmitriiS-dev/environment-setup)).
+- 🔭 **Exploring:** I like trying out new technology. Lately that's been Kubernetes, Helm and Azure.
+- 💬 **Languages:** most comfortable with TypeScript, Java, C# and Python. I've been looking into Rust 🦀
+- 🧰 **Tools I've used:** React, Spring Boot, .NET, Docker, Kubernetes, Helm, Azure, AWS and GitLab CI/CD.
+- 🐧 **Setup:** playing around with Neovim, a tmux config that's still a work in progress, and scripts for setting up servers ([environment-setup](https://github.com/DmitriiS-dev/environment-setup)).
 - 🤖 **AI:** building agents and LLM-powered apps, from hackathon projects to my own day-to-day workflows.
 - 🎓 **Background:** my university final year project, [AniFinder](https://github.com/DmitriiS-dev/Final-Year-Project), used machine learning to identify UK wildlife from a photo.
-- 📚 **Recently finished:** O'Reilly courses in Advanced Java and C#.
 
 <br clear="right"/>
 
@@ -31,19 +31,19 @@ I'm a full-stack engineer in London. I like taking an idea all the way from data
       <a href="https://github.com/DmitriiS-dev/honeyhive-showcase"><img src="./assets/projects/honeyhive.jpg" alt="HoneyHive products page"/></a>
       <p><b><a href="https://github.com/DmitriiS-dev/honeyhive-showcase">🍯 HoneyHive</a></b><br/>
       E-commerce platform connecting UK beekeepers with customers, with real-time stock reservation and a multi-step checkout. <a href="https://musical-marzipan-4eeb94.netlify.app/">Live demo</a></p>
-      <sub>React · TypeScript · Spring Boot · MySQL · Playwright · GitLab CI/CD</sub>
+      <p><i>React, TypeScript, Spring Boot, MySQL, Playwright, GitLab CI/CD</i></p>
     </td>
     <td width="33%" valign="top">
       <a href="https://github.com/DmitriiS-dev/Final-Year-Project"><img src="./assets/projects/anifinder.jpg" alt="AniFinder app screens and mascot"/></a>
       <p><b><a href="https://github.com/DmitriiS-dev/Final-Year-Project">🐾 AniFinder</a></b><br/>
       My final year project: an Android app that helps children identify UK animals and bugs from a photo, then quizzes them on what they found. <a href="https://www.youtube.com/watch?v=tqCyEpSSgD8">Video demo</a></p>
-      <sub>Kotlin · Python · TensorFlow · image classification</sub>
+      <p><i>Kotlin, Python, TensorFlow, image classification</i></p>
     </td>
     <td width="33%" valign="top">
-      <a href="https://github.com/DmitriiS-dev/FinQuery-UK-Banking-Products-Assistant"><img src="./assets/projects/finquery.jpg" alt="FinQuery assistant screen"/></a>
-      <p><b><a href="https://github.com/DmitriiS-dev/FinQuery-UK-Banking-Products-Assistant">💷 FinQuery</a></b><br/>
-      Hackathon AI assistant that finds and compares UK bank products using AI agents and graph queries. <a href="https://www.youtube.com/watch?v=bgXbbSBRVgU">Video demo</a></p>
-      <sub>React · FastAPI · ArangoDB · Groq API</sub>
+      <a href="https://github.com/nodeblackbox/groqy-1"><img src="./assets/projects/groqy.jpg" alt="Groqy kanban board"/></a>
+      <p><b><a href="https://github.com/nodeblackbox/groqy-1">🧠 Groqy</a></b><br/>
+      Team management platform built by a team of five in a week for the "Reasoning with O1" hackathon, with an embedded AI agent that helps people plan and track their tasks.</p>
+      <p><i>Next.js, Python, MongoDB, Qdrant, RAG, AI agents</i></p>
     </td>
   </tr>
 </table>
@@ -52,8 +52,7 @@ I'm a full-stack engineer in London. I like taking an idea all the way from data
 | --- | --- | --- |
 | 🦀 [aoc-2026](https://github.com/DmitriiS-dev/aoc-2026) | Advent of Code 2026 solutions | Rust |
 | ⚡ [basic-grpc-server](https://github.com/DmitriiS-dev/basic-grpc-server) | TaskFlow: a task service with a gRPC API and a Cobra CLI client | Go, gRPC, Protocol Buffers |
-| 🐧 [environment-setup](https://github.com/DmitriiS-dev/environment-setup) | One command to set up my dev environment on Ubuntu, Debian, Fedora, Arch, WSL and containers | Bash, Neovim, tmux, Fish |
-| 🎬 [VideoTranscriber](https://github.com/DmitriiS-dev/VideoTranscriber) | Upload a video, get back its audio or an audio summary | Java |
+| 🐧 [environment-setup](https://github.com/DmitriiS-dev/environment-setup) | Scripts to set up a dev machine or server on Ubuntu, Debian, Fedora, Arch, WSL and containers | Bash, Neovim, tmux, Fish |
 
 ### 🧰 Languages and tools
 
@@ -112,6 +111,9 @@ I'm a full-stack engineer in London. I like taking an idea all the way from data
   <a href="https://www.docker.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" title="Docker" width="40" height="40"/></a>
   <a href="https://docs.gitlab.com/ee/ci/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/gitlab/gitlab-original.svg" alt="GitLab CI/CD" title="GitLab CI/CD" width="40" height="40"/></a>
   <a href="https://github.com/features/actions" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/githubactions/githubactions-original.svg" alt="GitHub Actions" title="GitHub Actions" width="40" height="40"/></a>
+  <a href="https://kubernetes.io/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/kubernetes/kubernetes-original.svg" alt="Kubernetes" title="Kubernetes" width="40" height="40"/></a>
+  <a href="https://helm.sh/" target="_blank" rel="noreferrer"><img src="./assets/icons/helm.svg" alt="Helm" title="Helm" width="40" height="40"/></a>
+  <a href="https://azure.microsoft.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/azure/azure-original.svg" alt="Azure" title="Azure" width="40" height="40"/></a>
   <a href="https://aws.amazon.com/" target="_blank" rel="noreferrer"><img src="./assets/icons/aws.svg" alt="AWS" title="AWS" width="40" height="40"/></a>
   <a href="https://cloud.google.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/googlecloud/googlecloud-original.svg" alt="Google Cloud" title="Google Cloud" width="40" height="40"/></a>
   <a href="https://git-scm.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" alt="Git" title="Git" width="40" height="40"/></a>
@@ -131,12 +133,3 @@ I'm a full-stack engineer in London. I like taking an idea all the way from data
   <a href="https://jupyter.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/jupyter/jupyter-original.svg" alt="Jupyter" title="Jupyter" width="40" height="40"/></a>
   <a href="https://www.mathworks.com/products/matlab.html" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/matlab/matlab-original.svg" alt="MATLAB" title="MATLAB" width="40" height="40"/></a>
 </p>
-
-
-### 🐍 My contributions, eaten by a snake
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DmitriiS-dev/DmitriiS-dev/output/github-snake-dark.svg"/>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/DmitriiS-dev/DmitriiS-dev/output/github-snake.svg"/>
-  <img alt="Contribution graph being eaten by a snake" src="https://raw.githubusercontent.com/DmitriiS-dev/DmitriiS-dev/output/github-snake.svg"/>
-</picture>
